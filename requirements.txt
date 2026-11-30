@@ -1,0 +1,11 @@
+pydantic>=2.10
+pydantic-ai>=2.73.0
+google-genai>=2.34.0
+httpx
+python-dotenv
+librosa
+soundfile
+numpy
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.18

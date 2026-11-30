@@ -1,0 +1,41 @@
+# ==================== 敏感密钥与本地私有配置 ====================
+.env
+.env.*
+!.env.example
+
+# ==================== 本地任务工作区与原始素材（含克隆音色ID/云端缓存/录音） ====================
+projects/*
+!projects/.gitkeep
+misc/
+**/.gemini_files_cache.json
+**/*_messages.bytes.json
+**/uploads/
+*.tmp
+
+# ==================== Python 缓存与虚拟环境 ====================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# ==================== 前端依赖与构建产物 ====================
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+webpage_design/node_modules/
+webpage_design/voice.md
+
+# ==================== 编辑器与本地 Agent 会话 ====================
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

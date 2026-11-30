@@ -1,0 +1,16 @@
+{
+  "name": "guizang-design-antigravity",
+  "version": "0.1.4-agy",
+  "private": true,
+  "description": "歸藏设计系统与 5 个内容生产 Skill（Antigravity 适配版）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0",
+    "puppeteer-core": "^24.0.0",
+    "subset-font": "^2.9.0"
+  },
+  "license": "AGPL-3.0-only"
+}
